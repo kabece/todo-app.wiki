@@ -16,7 +16,7 @@ Dodajecie sobie do zmiennej środowiskowej PATH scieżkę do katalogu bin/ (tam 
 
 z konsoli wszystko leci do pliku mongo.log, zeby go miec na biezaco mozna otworzyc go tailem :-  
 
-    tail -f $(ścieżka do repo lokalnego)\db\log\mongo.log */
+    tail -f $(ścieżka do repo lokalnego)\db\log\mongo.log 
 
 No to skoro już wszystko ustawione to wracamy do konsoli, w które dawaliśmy to npm install i wpisujemy:
 
