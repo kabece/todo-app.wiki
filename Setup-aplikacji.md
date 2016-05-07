@@ -18,10 +18,15 @@ z konsoli wszystko leci do pliku mongo.log, zeby go miec na biezaco mozna otworz
 
     tail -f $(ścieżka do repo lokalnego)\db\log\mongo.log 
 
+Na windowsie polecam otworzyć powershella i tak: 
+
+    Get-Content -Path "C:\noderepo\db\log\mongo.log" -Wait
+
 No to skoro już wszystko ustawione to wracamy do konsoli, w które dawaliśmy to npm install i wpisujemy:
 
     node server.js
 
+Chociaż lepiej użyć nodemon.
 Jeżeli wszystko poszło ok to na localhost:8080 jest dostepna nasza apka.
 
 
